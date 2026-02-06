@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 3px;
+            padding: 0%;
+        }
+
+
+
+        body {
+            background-color: rgb(0, 15, 48);
+            color: white;
+        }
+
+        nav {
+
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            background-color: rgb(0, 15, 48);
+        }
+
+        ul {
+            display: flex;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 15px;
+        }
+
+
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .Signin {
+            color: blue;
+            width: 69px;
+            height: 19px;
+            background-color: #000F30;
+            padding: 5px;
+            margin: 10px 10px;
+            text-align: center;
+            border-radius: 10px;
+            background-color: rgb(81, 0, 255);
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+        }
+
+        .left {
+            font-size: 3rem;
+        }
+
+        .firstSection {
+            margin: 49px;
+            width: 40%;
+            display: flex;
+        }
+
+        .textGray {
+            color: gray;
+        }
+
+        .leftSection {
+            width: 40%;
+            margin: 69px 130px;
+            padding: 54px;
+            text-align: left;
+            font-size: 1.5rem;
+        }
+
+        .rightSection {
+            width: 40%;
+            height: 40%;
+            margin: 25px 34px;
+            padding: 10%;
+
+        }
+
+        .review {
+            display: flex;
+
+        }
+
+        .star {
+            width: 30%;
+
+            margin: 69px 167px;
+            text-align: center;
+
+        }
+
+        .pay {
+            width: 92%;
+            margin: 49px;
+            padding: 1 0%;
+            display: flex;
+            background-color: #01153f;
+            border-radius: 3%;
+        }
+
+        .payImg {
+            width: 50%;
+        }
+
+        .payImg img {
+            width: 90%;
+            height: auto;
+            display: block;
+        }
+
+        .right {
+            width: 37%;
+            margin: 89px 13px;
+        }
+
+        .skill {
+            margin: 84px -8px;
+        }
+
+        .skillHeader {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 1.5rem;
+        }
+
+        .progressBar {
+            width: 100%;
+            height: 4px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progressFill {
+            height: 100%;
+            background-color: #007bff;
+            border-radius: 10px;
+        }
+
+        .services {
+            width: 100%;
+            height: 50px;
+        }
+
+        .serviceHeader {
+            text-align: center;
+            margin: 29px 699px;
+            color: gray;
+            font-size: 1rem;
+        }
+
+        .serviceHeader1 {
+            text-align: center;
+            margin: 18px 501px;
+            color: gray;
+            font-size: 2rem;
+        }
+
+        .projects {
+
+            display: flex;
+            margin: 39px 30px;
+            justify-content: center;
+        }
+
+        .firstBox {
+            width: 20%;
+            height: 10%;
+            margin: 23px 78px;
+            padding: 27px;
+            border: 3px solid rgb(5 4 59);
+            background-color: rgb(5 4 59);
+            text-align: center;
+            border-radius: 18px;
+        }
+
+        .portfillioShowcase {
+            background-color: #01153f;
+
+
+        }
+
+        .Caseheading {
+            height: 29px;
+            width: 100%;
+            text-align: center;
+            color: gray;
+        }
+
+        .portfolioHead {
+            width: 100%;
+            text-align: center;
+            font-size: 2rem;
+        }
+
+        .showBox {
+            display: flex;
+        }
+
+        .portfolioImg {
+            width: 26%;
+            margin: 132px 5px;
+        }
+
+        .portfolioImg1 {
+            height: 3px;
+            width: 26%;
+            margin: 25px 5px;
+        }
+
+        .imgText {
+            text-align: center;
+            font-size: 2rem;
+        }
+
+        .par {
+            text-align: center;
+            color: gray;
+            font-size: 1.3rem;
+        }
+
+        .conclusion {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 21px 0px;
+        }
+
+        .conclusionimg img {
+            width: 500px;
+            height: auto;
+        }
+
+        .end {
+            text-align: center;
+        }
+
+        .concludepar {
+            font-size: 2rem;
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <header>
+        <nav>
+           <nav>
+            <div class="left">Roshan portfillio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li> <a href="/">Projects</a></li>
+                    <li><a href="/">Contact Me</a></li>
+                   <a   class="Register" href="{% url 'register' %}"> <button> Register</button> </a>
+                   <a class="Login" href="{% url 'login' %}"><button>Login</button> </a>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                <span class="textGray">Start learning</span>
+                <h1>Unveiling My Professional Odyssey: Portfolio Highlights</h1>
+            </div>
+            <div class="rightSection"></div>
+            <img src="bg1.png" alt="bgImg">
+        </section>
+        <section class="secondSection"></section>
+
+        <section class="review">
+            <div class="star">
+                <h2 style="font-size: 3rem;">4.86</h2>
+                <p style="font-size: 1.3rem;">Out of 5 stars from millions of people</p>
+            </div>
+            <div class="star">
+                <h2 style="font-size: 3rem;">5000</h2>
+                <p style="font-size: 1.3rem;"> Client Satifiction</p>
+            </div>
+            <div class="star">
+                <h2 style="font-size: 3rem;">1.9M</h2>
+                <p style="font-size: 1.3rem;"> download and trust</p>
+            </div>
+
+        </section>
+
+        <section class="pay">
+            <div class="payImg">
+                <img src="pay.png" alt="img">
+            </div>
+            <div class="right">
+                <span style="color: gray;">Build Yourself</span>
+                <div>
+                    <span style="font-size: 3.2rem;">Dream Big and go for the success</span>
+                </div>
+                <span style="font-size: 1.3rem;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci
+                    maxime a nam quia aspernatur ab
+                    saepe corporis porro veritatis perspiciatis!</span>
+
+                <div class="skill">
+                    <div class="skillHeader">
+                        <span>communication</span>
+                        <span>100%</span>
+                    </div>
+
+                    <div class="progressBar">
+                        <div class="progressFill" style="100%"></div>
+                    </div>
+
+                    <div class="skill">
+                        <div class="skillHeader">
+                            <span>Fast Pay</span>
+                            <span>100%</span>
+                        </div>
+
+                        <div class="progressBar">
+                            <div class="progressFill" style="100%"></div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="skillHeader">
+                                <span>Secure</span>
+                                <span>100%</span>
+                            </div>
+
+                            <div class="progressBar">
+                                <div class="progressFill" style="100%"></div>
+                            </div>
+                        </div>
+                    </div>
+        </section>
+
+        <section>
+            <div class="services">
+                <span class="serviceHeader">What I Can Do</span>
+                <span class="serviceHeader1">My abilities shines in the darkes mode</span>
+            </div>
+
+        </section>
+
+        <section class="projects">
+            <div class="firstBox">
+                <span style="font-size: 25px;">UX & Product Design</span>
+                <div>
+                    <span> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia itaque molestiae
+                        repellendus reprehenderit non, similique atque doloribus eaque minima nulla.</span>
+                </div>
+                <div>
+                    <a href="" style="text-decoration: none; color: rgb(55, 0, 255);font-size: 1.5rem;">
+                        <p> Get Started </p>
+                    </a>
+                </div>
+            </div>
+            <div class="firstBox">
+                <span style="font-size: 25px;">UX & Product Design</span>
+                <div>
+                    <span> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia itaque molestiae
+                        repellendus reprehenderit non, similique atque doloribus eaque minima nulla.</span>
+                </div>
+                <div>
+                    <a href="" style="text-decoration: none; color: rgb(55, 0, 255);font-size: 1.5rem;">
+                        <p> Get Started </p>
+                    </a>
+                </div>
+            </div>
+            <div class="firstBox">
+                <span style="font-size: 25px;">UX & Product Design</span>
+                <div>
+                    <span> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia itaque molestiae
+                        repellendus reprehenderit non, similique atque doloribus eaque minima nulla.</span>
+                </div>
+                <div>
+                    <a href="" style="text-decoration: none; color: rgb(55, 0, 255);font-size: 1.5rem;">
+                        <p> Get Started </p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfillioShowcase">
+            <div class="Caseheading">
+                <span>Portfolio</span>
+            </div>
+
+            <div class="portfolioHead">
+                Explore my professional profile
+            </div>
+
+            <div class="Caseheading">
+                <span>Dive into the skills that I have cultivated in this <br> 5 years of professional life</span>
+            </div>
+
+            <div class="showBox">
+                <div class="portfolioImg1">
+                    <img src="circles.png" alt="img">
+                    <div class="imgText">Fly High</div>
+                    <div class="par"><span>Lorem ipsum dolor sit amet.</span></div>
+                </div>
+                <div class="portfolioImg">
+                    <img src="waterfall.png" alt="img">
+                    <div class="imgText">Water Fall</div>
+                    <div class="par"><span>Lorem ipsum dolor sit amet.</span></div>
+                </div>
+                <div class="portfolioImg1">
+                    <img src="magnet.png" alt="">
+                    <div class="imgText">Stairs to sucess</div>
+                    <div class="par"><span>Lorem ipsum dolor sit amet.</span></div>
+                </div>
+
+                <div class="portfolioImg">
+                    <img src="magnetBall.png" alt="">
+                    <div class="imgText">Difficult Decision</div>
+                    <div class="par"><span>Lorem ipsum dolor sit amet.</span></div>
+                </div>
+            </div>
+
+
+        </section>
+
+        <section class="conclusion">
+            <div class="conclusionimg">
+                <img src="conclusion.png" alt="img">
+            </div>
+        </section>
+
+        <section class="end">
+            <div class="concludepar">
+                <div>Thank you for being patience with me.</div>
+                <div style="font-size: 1.5rem; color: gray;">That was my profile you just explored</div>
+                <div style="font-size: 1.3rem; color: gray;">Have a blessed day!!</div>
+            </div>
+        </section>
+
+
+    </main>
+
+
+</body>
+
+</html>
